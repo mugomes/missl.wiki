@@ -1,0 +1,1 @@
+Copyright (C) 2025 Murilo Gomes Julio
